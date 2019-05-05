@@ -14,17 +14,21 @@
         </tr>
 		<tr>
             <th>Parameter Query</th>
-            <td> </td>
+            <td>electionId : Integer <br> choiceNumber : Integer <br> voterUserId : Integer  </td>
         </tr>
         <tr>
             <th>Request Body</th>
-            <td> </td>
+            <td> Empty </td>
         </tr>
         <tr>
             <th>Response OK</th>
             <td>
 
+
 <pre>
+{ 
+"message" : "successful"
+} 
 </pre>
             </td>
         </tr>
@@ -49,17 +53,20 @@
         </tr>
 		<tr>
             <th>Parameter Query</th>
-            <td> </td>
+            <td> electionId : Integer <br> voterUserId : Integer  </td>
         </tr>
         <tr>
             <th>Request Body</th>
-            <td> </td>
+            <td>Empty</td>
         </tr>
         <tr>
             <th>Response OK</th>
             <td>
 
 <pre>
+{ 
+"message" : "successful"
+} 
 </pre>
             </td>
         </tr>
