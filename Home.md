@@ -5,4 +5,4 @@ This modules uses a MySQL database for this mean and you can find about how it w
 
 In following section you can find the list of APIs that it contains. you can find more information about it [here](https://github.com/ardalanfp/FUM_Election_ElectionPortal/wiki/API-list).
 
-This module have been dockerized in this  [repository](https://hub.docker.com/r/ardalanfp/fum_election_electionmanager). it uses the port 8090 itself (it is specified in the application.properties file), however when deploying you can bind any other port to the container running it.
+This module have been dockerized in this  [repository](https://hub.docker.com/r/ardalanfp/fum_election_electionportal). it uses the port 8090 itself (it is specified in the application.properties file), however when deploying you can bind any other port to the container running it.
