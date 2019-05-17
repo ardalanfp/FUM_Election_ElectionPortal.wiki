@@ -14,7 +14,7 @@
         </tr>
 		<tr>
             <th>Parameter Query</th>
-            <td>electionId : Integer <br> choiceNumber : Integer <br> voterUserId : Integer  </td>
+            <td>electionId : Integer <br> choiceNumber : Integer <br> voterUserId : String  </td>
         </tr>
         <tr>
             <th>Request Body</th>
@@ -22,7 +22,7 @@
         </tr>
         <tr>
             <th>Response OK</th>
-            <td>
+            <td> 
 
 
 <pre>
@@ -49,11 +49,11 @@
         </tr>
         <tr>
             <th>URL</th>
-            <td>/hasVoted</td>
+            <td>/allowedToVote</td>
         </tr>
 		<tr>
             <th>Parameter Query</th>
-            <td> electionId : Integer <br> voterUserId : Integer  </td>
+            <td> electionId : Integer <br> voterUserId : String </td>
         </tr>
         <tr>
             <th>Request Body</th>
@@ -92,8 +92,7 @@
         <tr>
             <th>Response OK</th>
             <td>
-
-            </td>
+200 OK      </td>
         </tr>
     </tbody>
 </table>
