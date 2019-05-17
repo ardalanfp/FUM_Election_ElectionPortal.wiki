@@ -74,3 +74,28 @@
 </table>
 
 ++++
+
+== hearbeat ==
+
+++++
+
+<table>
+    <tbody>
+        <tr>
+            <th>HTTP Method</th>
+            <td>GET</td>
+        </tr>
+        <tr>
+            <th>URL</th>
+            <td>/heartbeat</td>
+        </tr>
+        <tr>
+            <th>Response OK</th>
+            <td>
+
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+++++
